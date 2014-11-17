@@ -28,3 +28,59 @@ You’ll notice that the heading isn't called h1, h2, etc. Due to the fact that 
 You’ll notice that there isn't any CSS. I feel like it’s over complex for what needs to be displayed, so at this stage everything is done using attributes. The next section explains them in greater depth.  
 
 # Using Element Attributes  
+As mentioned in the previous section, how elements look is determined by element attributes, not CSS. Most elements within the body take the following attributes:  
+Note: color can also be used instead of colour, you don’t need to use the British spelling.  
+
+colour (text colour)  
+bgcolour (background colour)  
+height  
+width  
+
+You can use the colour attributes like this:  
+`<p bgcolour="red" colour="white">`    
+`Paragraph text.`    
+`</p>`    
+
+Sometimes setting height doesn't actually set the element height, if you need to use a set height try wrapping the element with a div.  
+
+Here is a list of pretty much all the available elements and the attributes they accept. * indicates that the attribute must be supplied  
+
+div:  
+- char (the background character, useful for creating splitters with ‘-‘, for example)  
+float, p, h, a:  
+- align (text align, accepts: ‘left’, ‘right’ or ‘center’)
+
+input:
+- type * (the same as it is in normal HTML, accepts: ‘text’, ‘password’, ‘submit’, 'hidden', 'file')
+- name * (same as in normal HTML)
+- value (same as in normal HTML)
+
+input (text & password):
+- placeholder (placeholder text when the value is empty)
+- plcolour (colour of the placeholder text)
+- selcolour (colour of selected text)
+- selbgcolour (background colour of selected text)
+
+select:
+- value (same as in normal HTML, sets selected option [use the option value, not text])
+
+option:
+- value (same as in normal HTML, the value when submitted, not the shown text)
+
+a:
+- href * (same as normal HTML, doesn’t accept anchor tags yet)
+- ulcolour (the link underline colour, accepts all colours and ‘none’)
+
+img:
+- src * (same as normal HTML)
+- type * (the image format, accepts: ‘nfp’ (or ‘paint’), ‘nft’ or ‘skch’ (or ‘sketch’)
+
+center, br:
+- no special attributes
+
+form:
+- action (same as HTML)
+- method (same as HTML, accepts: ‘post’ and ‘get’)
+
+
+Some attributes will be explained in greater detail in later sections, but most of them function pretty much identically to HTML.
