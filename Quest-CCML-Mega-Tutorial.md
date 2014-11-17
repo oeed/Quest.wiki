@@ -13,7 +13,6 @@ So, here’s a basic page template, it doesn't have much at this stage, but it w
 `<head>`
 `<title>Welcome to your website!</title>`
 `</head>`
-
 `<body>`
 `<br>`
 `<h>Welcome to your website!</h>`
