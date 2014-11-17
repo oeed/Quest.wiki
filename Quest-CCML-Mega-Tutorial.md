@@ -12,17 +12,19 @@ So, here’s a basic page template, it doesn't have much at this stage, but it w
 `<html>`    
 `<head>`    
 `<title>Welcome to your website!</title>`    
-`</head>`
-`<body>`
-`<br>`
-`<h>Welcome to your website!</h>`
-`<br>`
-`<p width="46" align="center">`
-`Paragraph text.`
-`</p>`
-`</body>`
-`</html>`
+`</head>`    
+`<body>`    
+`<br>`    
+`<h>Welcome to your website!</h>`    
+`<br>`    
+`<p width="46" align="center">`    
+`Paragraph text.`    
+`</p>`    
+`</body>`    
+`</html>`    
 
-You’ll notice that the heading isn’t called h1, h2, etc. Due to the fact that you cannot have multiple font sizes in ComputerCraft there isn’t really a need for multiple heading sizes. By default headings are full width and centred.
+You’ll notice that the heading isn't called h1, h2, etc. Due to the fact that you cannot have multiple font sizes in ComputerCraft there isn't really a need for multiple heading sizes. By default headings are full width and centred.  
 
-You’ll notice that there isn’t any CSS. I feel like it’s over complex for what needs to be displayed, so at this stage everything is done using attributes. The next section explains them in greater depth.
+You’ll notice that there isn't any CSS. I feel like it’s over complex for what needs to be displayed, so at this stage everything is done using attributes. The next section explains them in greater depth.  
+
+# Using Element Attributes  
