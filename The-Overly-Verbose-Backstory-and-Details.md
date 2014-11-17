@@ -7,6 +7,7 @@ It doesn't support full HTML pages, it's simply not possible due to the screen l
 * Session persistence (i.e. cookies or being able to login, etc)
 * Forms (text boxes, buttons, etc.)
 * Embedded Lua with a jQuery like API  
+
 There are also, at this stage, two essential web sites/services.  
 The first is called 'The Hub'. At this stage it's a pretty barebones (but still neat) search engine, but it will eventually hopefully become a bit more of a hub for everything with news, etc.  
 The second is called 'Quest Host'. Basically it allows you to easily host your own static (i.e. no PHP) web pages with your own domain. Any site hosted on Quest Host uses the .qst TLD. So, if you're site is called 'mygames' it will be found at 'mygames.qst'.  
