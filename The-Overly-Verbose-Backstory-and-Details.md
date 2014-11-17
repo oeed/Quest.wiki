@@ -13,4 +13,12 @@ The first is called 'The Hub'. At this stage it's a pretty barebones (but still 
 
 The second is called 'Quest Host'. Basically it allows you to easily host your own static (i.e. no PHP) web pages with your own domain. Any site hosted on Quest Host uses the .qst TLD. So, if you're site is called 'mygames' it will be found at 'mygames.qst'.  
 
-You can also host a server over Wi-Fi, like you could using Rednet with Firewolf. At the moment they're only static pages, but I might make a PHP type language for it (or someone else could, nudge nudge wink wink :P). Each server has it's own name, such as basesite, and you can then go to wifi://basesite to access it.
+You can also host a server over Wi-Fi, like you could using Rednet with Firewolf. At the moment they're only static pages, but I might make a PHP type language for it (or someone else could, nudge nudge wink wink :P). Each server has it's own name, such as basesite, and you can then go to wifi://basesite to access it.  
+## More Rambling/Known Issues  
+Quest Host is a little annoying to use at the moment, but you don't have to use it. If you've got a web server on the internet (use 000webhost if you don't) you can host a site easily.  
+
+The Hub search engine isn't amazing really. I'm fairly happy with it, but it's no where near as good as Google.  
+
+Everything is probably super buggy, please let me know about any bugs you find.  
+
+This will be added to OneOS 1.3 when it's stable enough.  
