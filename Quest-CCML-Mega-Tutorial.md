@@ -1,0 +1,29 @@
+This is going to be another fairly large tutorial. If you haven’t already seen it, you should checkout Quest. Simply put, it’s an HTML(ish) web browser which functions as close to a standard web browser as I could realistically make it in ComputerCraft given the screen space, storage space, character size and HTTP limitations that exist. You can use things like PHP, Node.JS, or even ASP if you’re strange enough. You can also make plain old static web pages, which is where we will start.  
+
+Even if you’ve made tons of HTML pages before, there are a number of notable differences. However, I’ve tried to make everything as close as possible to HTML, you’d be rather surprised how much is identical. In fact, if you haven’t used HTML before I’d recommend learning the basics somewhere else first, I’m going to be fairly specific about the differences rather than teaching from scratch.  
+
+# Creating Your First Page  
+The first and most important difference when creating a page is the doctype. In most cases you’ve probably haven’t really touched the page doctype. When creating a CCML page (the special for of HTML for Quest) you must set the page doctype. If you don’t the page simply won’t load, it’ll just give an error. This is to prevent normal web pages loading and screwing up/crashing the browser.  
+
+In terms of storing/hosting this page, you have a few options. The first and probably best way at this stage is to just create a file called index.ccml on your computer and edit that. You could also use Quest Host or host it on your own server, but it’s quicker an easier to just store it on the computer.  
+
+So, here’s a basic page template, it doesn't have much at this stage, but it will help you get started.  
+`<!DOCTYPE ccml>`
+`<html>`
+`<head>`
+`<title>Welcome to your website!</title>`
+`</head>`
+
+`<body>`
+`<br>`
+`<h>Welcome to your website!</h>`
+`<br>`
+`<p width="46" align="center">`
+`Paragraph text.`
+`</p>`
+`</body>`
+`</html>`
+
+You’ll notice that the heading isn’t called h1, h2, etc. Due to the fact that you cannot have multiple font sizes in ComputerCraft there isn’t really a need for multiple heading sizes. By default headings are full width and centred.
+
+You’ll notice that there isn’t any CSS. I feel like it’s over complex for what needs to be displayed, so at this stage everything is done using attributes. The next section explains them in greater depth.
