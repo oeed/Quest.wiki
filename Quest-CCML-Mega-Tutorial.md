@@ -8,10 +8,10 @@ The first and most important difference when creating a page is the doctype. In 
 In terms of storing/hosting this page, you have a few options. The first and probably best way at this stage is to just create a file called index.ccml on your computer and edit that. You could also use Quest Host or host it on your own server, but it’s quicker an easier to just store it on the computer.  
 
 So, here’s a basic page template, it doesn't have much at this stage, but it will help you get started.  
-`<!DOCTYPE ccml>`
-`<html>`
-`<head>`
-`<title>Welcome to your website!</title>`
+`<!DOCTYPE ccml>`    
+`<html>`    
+`<head>`    
+`<title>Welcome to your website!</title>`    
 `</head>`
 `<body>`
 `<br>`
