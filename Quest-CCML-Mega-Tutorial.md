@@ -47,6 +47,7 @@ Here is a list of pretty much all the available elements and the attributes they
 
 div:  
 - char (the background character, useful for creating splitters with ‘-‘, for example)  
+
 float, p, h, a:  
 - align (text align, accepts: ‘left’, ‘right’ or ‘center’)
 
@@ -84,3 +85,19 @@ form:
 
 
 Some attributes will be explained in greater detail in later sections, but most of them function pretty much identically to HTML.
+
+# Making a Wi-Fi Server  
+I'll add this soon, just need to get a few screenies!  
+
+# Creating Links  
+Links but the net in internet, the webs in interwebs, and the web in web. In other words, they’re pretty useful.
+
+Links in CCML function pretty much identically to as they do normally, you can use absolute URLs (e.g. http://computercraft.info/forms2/) and relative URLs (e.g. /mypage.ccml or mypage.ccml).
+
+You can’t yet use page anchors, but if there’s demand for them I might add them.
+
+Links also accept the ulcolour attribute. This sets the underline colour of the link, you can also use ‘none’ which will remove the underline completely making the element one pixel high rather than two.
+
+By default links take up 100% width and align to the left, you can use the related attributes to change this.
+
+If you need any other help with links take a look at how HTML links work, they’re almost identical.
