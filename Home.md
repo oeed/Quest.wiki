@@ -5,3 +5,5 @@ Yes, ComputerCraft browsers such as Firewolf and others exist, but Quest uses re
 This means players on other servers or worlds can access the website.  
 A tutorial on CCML (The markup language used in Quest) can be found at  
 <http://www.computercraft.info/forums2/index.php?/topic/20879-questccml-mega-tutorial/>
+The pastebin code for the client is [VDUGPdiA](http://pastebin.com/VDUGPdiA)
+(Run using: `pastebin get VDUGPdiA quest`)
