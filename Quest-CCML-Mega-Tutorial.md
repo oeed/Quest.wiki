@@ -92,7 +92,7 @@ I'll add this soon, just need to get a few screenies!
 # Creating Links  
 Links but the net in internet, the webs in interwebs, and the web in web. In other words, they’re pretty useful.
 
-Links in CCML function pretty much identically to as they do normally, you can use absolute URLs (e.g. http://computercraft.info/forms2/) and relative URLs (e.g. /mypage.ccml or mypage.ccml).
+Links in CCML function pretty much identically to as they do normally, you can use absolute URLs (e.g. http://computercraft.info/forums2/) and relative URLs (e.g. /mypage.ccml or mypage.ccml).
 
 You can’t yet use page anchors, but if there’s demand for them I might add them.
 
